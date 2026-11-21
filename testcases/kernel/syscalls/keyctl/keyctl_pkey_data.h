@@ -2,7 +2,7 @@
 /*
  * Copyright (c) 2026 Andrea Cervesato <andrea.cervesato@suse.com>
  *
- * Static test vectors for KEYCTL_PKEY_* tests (keyctl29..keyctl33).
+ * Static test vectors for KEYCTL_PKEY_* tests (keyctl29..keyctl31).
  */
 
 #ifndef KEYCTL_PKEY_DATA_H__
